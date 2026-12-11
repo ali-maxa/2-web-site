@@ -1,0 +1,426 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #090811;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER */
+
+header {
+  width: 100%;
+  min-height: 80px;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #100e1c;
+  border-bottom: 1px solid #29233c;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: "Orbitron", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: white;
+}
+
+.logo span {
+  color: #a855f7;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  color: #c4bfd1;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #c084fc;
+}
+
+.nav-btn,
+.main-btn {
+  background: linear-gradient(90deg, #9333ea, #c026d3);
+  padding: 12px 22px;
+  border-radius: 8px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-btn:hover,
+.main-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 25px #9333ea70;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+  padding: 120px 10%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #090811 10%, #090811d9 55%, transparent),
+    url("https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1600")
+      center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: #c084fc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: #b35cf5;
+  text-shadow: 0 0 30px #9333ea80;
+}
+
+.hero p {
+  color: #aaa5ba;
+  max-width: 450px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.second-btn {
+  border: 1px solid #8b5cf6;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.second-btn:hover {
+  background: #9333ea;
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 85px 8%;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 29px;
+  margin-top: 10px;
+}
+
+.view-all {
+  color: #c084fc;
+  font-size: 13px;
+}
+
+/* MANGA CARDS */
+
+.manga-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.manga-card {
+  background: #151321;
+  border: 1px solid #29233c;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: 0.35s;
+}
+
+.manga-card:hover {
+  transform: translateY(-10px);
+  border-color: #a855f7;
+  box-shadow: 0 10px 30px #9333ea25;
+}
+
+.manga-card img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  padding: 18px;
+}
+
+.category {
+  color: #c084fc;
+  font-size: 11px;
+}
+
+.card-info h3 {
+  font-size: 19px;
+  margin: 9px 0;
+}
+
+.card-info p {
+  font-size: 12px;
+  color: #aaa5ba;
+  margin-bottom: 18px;
+}
+
+.read-btn {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  border-radius: 7px;
+  background: #272039;
+  color: #d8b4fe;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.read-btn:hover {
+  background: #9333ea;
+  color: white;
+}
+
+/* BANNER */
+
+.banner {
+  margin: 20px 8%;
+  padding: 65px;
+  border-radius: 18px;
+  background:
+    linear-gradient(90deg, #581c87e8, #171027ed),
+    url("https://images.unsplash.com/photo-1560972550-aba3456b5564?w=1400")
+      center/cover;
+}
+
+.banner h2 {
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.banner p {
+  color: #ddd;
+  margin-bottom: 25px;
+}
+
+/* GENRES */
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.genre-grid a {
+  padding: 25px;
+  background: #171425;
+  border: 1px solid #302743;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.genre-grid a:hover {
+  background: #7527b7;
+  transform: scale(1.04);
+}
+
+/* NEW MANGA */
+
+.new-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.new-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 9px;
+  background: #171425;
+  border: 1px solid #302743;
+  transition: 0.3s;
+}
+
+.new-list a:hover {
+  border-color: #a855f7;
+  background: #211831;
+}
+
+.new-list a span:nth-child(2) {
+  color: #c084fc;
+  font-size: 13px;
+}
+
+/* DETAILS */
+
+.details {
+  background: #141122;
+  border-bottom: 1px solid #302743;
+  scroll-margin-top: 80px;
+}
+
+.details h2 {
+  font-size: 30px;
+  color: #c084fc;
+  margin-bottom: 15px;
+}
+
+.details p {
+  color: #c4bfd1;
+  margin-bottom: 25px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 60px 20px 25px;
+  background: #100e1c;
+  border-top: 1px solid #29233c;
+}
+
+footer p {
+  color: #9992a9;
+  font-size: 13px;
+  margin: 15px 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+  font-size: 13px;
+}
+
+.footer-links a:hover {
+  color: #c084fc;
+}
+
+.copyright {
+  border-top: 1px solid #29233c;
+  padding-top: 20px;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .manga-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  header {
+    padding: 18px 4%;
+  }
+}
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  .hero {
+    padding: 90px 7%;
+    min-height: 550px;
+  }
+
+  .section {
+    padding: 55px 6%;
+  }
+
+  .manga-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .manga-card img {
+    height: 210px;
+  }
+
+  .card-info {
+    padding: 12px;
+  }
+
+  .card-info h3 {
+    font-size: 15px;
+  }
+
+  .section-title h2 {
+    font-size: 22px;
+  }
+
+  .genre-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner {
+    margin: 10px 5%;
+    padding: 35px 22px;
+  }
+
+  .banner h2 {
+    font-size: 25px;
+  }
+}
